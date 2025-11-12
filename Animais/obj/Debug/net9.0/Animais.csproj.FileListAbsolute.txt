@@ -1,0 +1,4 @@
+C:\Users\51478718889\Desktop\AnimaisAtividadeInterface\Animais\obj\Debug\net9.0\Animais.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\51478718889\Desktop\AnimaisAtividadeInterface\Animais\obj\Debug\net9.0\Animais.AssemblyInfoInputs.cache
+C:\Users\51478718889\Desktop\AnimaisAtividadeInterface\Animais\obj\Debug\net9.0\Animais.AssemblyInfo.cs
+C:\Users\51478718889\Desktop\AnimaisAtividadeInterface\Animais\obj\Debug\net9.0\Animais.csproj.CoreCompileInputs.cache
